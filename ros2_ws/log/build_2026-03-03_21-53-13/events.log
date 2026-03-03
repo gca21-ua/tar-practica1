@@ -1,0 +1,12 @@
+[0.000000] (-) TimerEvent: {}
+[0.001435] (-) JobUnselected: {'identifier': 'interfaz'}
+[0.001546] (-) JobUnselected: {'identifier': 'interfaz_servicio_suma'}
+[0.001567] (-) JobUnselected: {'identifier': 'mi_accion'}
+[0.001583] (-) JobUnselected: {'identifier': 'p2pkg'}
+[0.001598] (-) JobUnselected: {'identifier': 'primer_paquete'}
+[0.001614] (-) JobUnselected: {'identifier': 'service_temp'}
+[0.001629] (-) JobUnselected: {'identifier': 'servicio_suma'}
+[0.001649] (battery_act) JobQueued: {'identifier': 'battery_act', 'dependencies': OrderedDict([('interfaz', '/workspace/ros2_ws/install/interfaz')])}
+[0.003887] (battery_act) JobStarted: {'identifier': 'battery_act'}
+[0.014493] (battery_act) JobEnded: {'identifier': 'battery_act', 'rc': 1}
+[0.024089] (-) EventReactorShutdown: {}
